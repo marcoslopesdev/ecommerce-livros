@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Painel Administrativo - Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <h1>Painel Administrativo - Dashboard</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="admin-clientes.html">Clientes</a></li>
+          <li><a href="admin-pedidos.html">Pedidos</a></li>
+          <li><a href="admin-dashboard.html">Dashboard</a></li>
+        </ul>
+      </nav>
+      <div class="voltar-home">
+        <a href="../index.html">Voltar à Home</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="admin-conteudo">
+        <h2>Dashboard</h2>
+
+        <div class="dashboard-cards">
+          <div class="dashboard-card">
+            <p class="dashboard-numero">128</p>
+            <p>Pedidos este mês</p>
+          </div>
+          <div class="dashboard-card">
+            <p class="dashboard-numero">R$ 12.430,00</p>
+            <p>Faturamento este mês</p>
+          </div>
+          <div class="dashboard-card">
+            <p class="dashboard-numero">45</p>
+            <p>Novos clientes</p>
+          </div>
+        </div>
+
+        <div class="grafico-container">
+          <canvas id="graficoVendas"></canvas>
+        </div>
+
+        <div class="grafico-container">
+          <canvas id="graficoLivros"></canvas>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const ctxVendas = document.getElementById("graficoVendas");
+      new Chart(ctxVendas, {
+        type: "line",
+        data: {
+          labels: ["Mar", "Abr", "Mai", "Jun", "Jul", "Ago"],
+          datasets: [
+            {
+              label: "Faturamento (R$)",
+              data: [8200, 9500, 7800, 11200, 10400, 12430],
+              borderColor: "#fd1d24",
+              backgroundColor: "rgba(253, 29, 36, 0.1)",
+              fill: true,
+              tension: 0.3,
+            },
+          ],
+        },
+        options: {
+          responsive: true,
+          plugins: {
+            title: { display: true, text: "Faturamento por Mês" },
+          },
+        },
+      });
+
+      const ctxLivros = document.getElementById("graficoLivros");
+      new Chart(ctxLivros, {
+        type: "bar",
+        data: {
+          labels: ["Fundação", "Duna", "Eu, Robô", "Guerra dos Mundos", "2001"],
+          datasets: [
+            {
+              label: "Unidades vendidas",
+              data: [42, 38, 35, 29, 24],
+              backgroundColor: "#232323",
+            },
+          ],
+        },
+        options: {
+          responsive: true,
+          plugins: {
+            title: { display: true, text: "Livros Mais Vendidos" },
+          },
+        },
+      });
+    </script>
+
+    <footer>
+      <p>&copy; 2026 Livraria Próxima Página. Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Painel Administrativo - Pedidos</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <h1>Painel Administrativo - Pedidos</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="admin-clientes.html">Clientes</a></li>
+          <li><a href="admin-pedidos.html">Pedidos</a></li>
+          <li><a href="admin-dashboard.html">Dashboard</a></li>
+        </ul>
+      </nav>
+      <div class="voltar-home">
+        <a href="../index.html">Voltar à Home</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="admin-conteudo">
+        <h2>Gerenciar Pedidos</h2>
+
+        <table class="tabela-admin">
+          <thead>
+            <tr>
+              <th>Pedido</th>
+              <th>Cliente</th>
+              <th>Status Atual</th>
+              <th>Ação</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#1001</td>
+              <td>Ana Almeida</td>
+              <td><span class="status status-aberto">Em Aberto</span></td>
+              <td>
+                <button class="btn-atualizar">
+                  Avançar para Em Processamento
+                </button>
+              </td>
+            </tr>
+            <tr>
+              <td>#1002</td>
+              <td>Bruno Braga</td>
+              <td>
+                <span class="status status-processamento"
+                  >Em Processamento</span
+                >
+              </td>
+              <td>
+                <button class="btn-atualizar">
+                  Avançar para Pagamento Realizado
+                </button>
+              </td>
+            </tr>
+            <tr>
+              <td>#1003</td>
+              <td>Caio Câmara</td>
+              <td>
+                <span class="status status-pagamento">Pagamento Realizado</span>
+              </td>
+              <td>
+                <button class="btn-atualizar">Avançar para Em Trânsito</button>
+              </td>
+            </tr>
+            <tr>
+              <td>#1004</td>
+              <td>Ana Almeida</td>
+              <td><span class="status status-transito">Em Trânsito</span></td>
+              <td>
+                <button class="btn-atualizar">Avançar para Entregue</button>
+              </td>
+            </tr>
+            <tr>
+              <td>#1005</td>
+              <td>Bruno Braga</td>
+              <td>
+                <span class="status status-troca-solicitada"
+                  >Troca Solicitada</span
+                >
+              </td>
+              <td>
+                <button class="btn-confirmar">Aceitar Troca</button>
+                <button class="btn-cancelar">Negar Troca</button>
+              </td>
+            </tr>
+            <tr>
+              <td>#1006</td>
+              <td>Caio Câmara</td>
+              <td>
+                <span class="status status-item-enviado">Item Enviado</span>
+              </td>
+              <td>
+                <button class="btn-atualizar">Confirmar Item Recebido</button>
+              </td>
+            </tr>
+            <tr>
+              <td>#1007</td>
+              <td>Ana Almeida</td>
+              <td>
+                <span class="status status-item-recebido">Item Recebido</span>
+              </td>
+              <td><button class="btn-atualizar">Processar Troca</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Livraria Próxima Página. Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>

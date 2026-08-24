@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Painel Administrativo - Clientes</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <h1>Painel Administrativo - Clientes</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="admin-clientes.html">Clientes</a></li>
+          <li><a href="admin-pedidos.html">Pedidos</a></li>
+          <li><a href="admin-dashboard.html">Dashboard</a></li>
+        </ul>
+      </nav>
+      <div class="voltar-home">
+        <a href="../index.html">Voltar à Home</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="admin-conteudo">
+        <h2>Gerenciar Clientes</h2>
+
+        <table class="tabela-admin">
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>E-mail</th>
+              <th>Data de Cadastro</th>
+              <th>Status</th>
+              <th>Ação</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ana Almeida</td>
+              <td>ana.almeida@email.com</td>
+              <td>12/03/2026</td>
+              <td><span class="status status-entregue">Ativo</span></td>
+              <td><button class="btn-ativar">Ativar</button></td>
+              <td><button class="btn-inativar">Inativar</button></td>
+              <td><button class="btn-editar">Editar</button></td>
+            </tr>
+            <tr>
+              <td>Bruno Braga</td>
+              <td>bruno.braga@email.com</td>
+              <td>05/05/2026</td>
+              <td><span class="status status-entregue">Ativo</span></td>
+              <td><button class="btn-ativar">Ativar</button></td>
+              <td><button class="btn-inativar">Inativar</button></td>
+              <td><button class="btn-editar">Editar</button></td>
+            </tr>
+            <tr>
+              <td>Caio Câmara</td>
+              <td>caio.camara@email.com</td>
+              <td>20/07/2026</td>
+              <td><span class="status status-aberto">Inativo</span></td>
+              <td><button class="btn-ativar">Ativar</button></td>
+              <td><button class="btn-inativar">Inativar</button></td>
+              <td><button class="btn-editar">Editar</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Livraria Próxima Página. Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>
